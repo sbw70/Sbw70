@@ -1,16 +1,20 @@
-## Hi there 👋
+# Xer0trust
 
-<!--
-**sbw70/Sbw70** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Provider-sovereign verification architecture.
 
-Here are some ideas to get you started:
+Xer0trust develops architectural constraint frameworks that preserve execution authority within provider-controlled boundaries.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Core
+- Neutral Unified Verification Layer (NUVL)
+- Stateless bind-and-forward verification
+- Authority containment across distributed systems
+
+## Focus Areas
+- Multi-provider execution constraints
+- Temporal gatekeeping
+- Ledger boundary isolation
+- Quantum-influenced verification environments
+
+Website: https://xer0trust.com
+
+Organization: Xer0trust LLC
